@@ -1,0 +1,14 @@
+CYTOGUARD | PERSONAL REVIEW BEFORE SUBMISSION
+
+1. Open the HTML. Select 017, run the model, and show the reference. The score is about 0.4235, so it is deferred; the reference is malignant.
+2. Select 066, run, show reference. The score is about 0.0514, so it receives a lower-score label even though it is malignant. Do not hide this error.
+3. Read the benchmark table. A binary threshold of 0.20 also misses only one malignant case, but produces three false positives. Deferral trades this for six reviews. The assumed cost ties. The project has not shown that review improves real patient outcomes.
+4. Explain the code in your own words: train.py fits a standard scaler and logistic regression on training data; validation chooses thresholds; a separate test set evaluates the policies. model.js stores fitted coefficients, scores and archived examples. app.js recomputes selected scores in the browser. test_browser.py compares browser output with Python.
+5. Explain the main limitation: historical data, no external validation, no demographic subgroup data, no clinical workflow study. The probabilities are not clinically calibrated. No live inputs are accepted. Do not claim to have conducted clinical research or independently coded the prototype.
+6. Review the Devpost draft and actual demo video. Confirm you understand the method and can explain it. Upload the video and enter its link plus the public repository URL. Submit personally after reviewing the actual rules and fields. Do not claim an upload or submission until confirmed.
+
+Likely judge question: Why logistic regression? It is a simple, reproducible baseline for numeric nuclear features and allows feature contributions to be traced; the focus is the policy rather than novelty of the classifier.
+Why not use 0.20 alone? It achieves the same missed-label count and assumed cost in the primary test. A review policy makes the uncertain interval explicit, but its utility depends on review capacity and performance.
+Why 10:2:1? Illustrative asymmetric costs used to show a trade-off; not clinical estimates.
+Why repeat splits? One split can be favourable by chance. Repeating the entire process tests sensitivity, but overlapping splits are not independent studies.
+What is the next test? A prespecified external-site validation with calibration, subgroup assessment and real review burden.

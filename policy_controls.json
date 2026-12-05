@@ -1,0 +1,60 @@
+{
+  "equal_budget_random": {
+    "negative_pool": 76,
+    "malignant_in_pool": 4,
+    "budget": 6,
+    "malignant_deferred": 3,
+    "random_expected": 0.3157894736842105,
+    "random_tail_at_least_observed": 0.0011029053566905046
+  },
+  "conformal": [
+    {
+      "alpha": 0.05,
+      "q_benign": 0.09532017908426424,
+      "q_malignant": 0.6713765112353193,
+      "coverage": 0.9122807017543859,
+      "malignant_coverage": 0.9523809523809523,
+      "benign_coverage": 0.8888888888888888,
+      "empty_sets": 8,
+      "two_label_sets": 0,
+      "fn": 1,
+      "fp": 1,
+      "review": 8,
+      "review_malignant": 1,
+      "review_benign": 7,
+      "cost": 20
+    },
+    {
+      "alpha": 0.1,
+      "q_benign": 0.03807254738467759,
+      "q_malignant": 0.46658870103427785,
+      "coverage": 0.8157894736842105,
+      "malignant_coverage": 0.9047619047619048,
+      "benign_coverage": 0.7638888888888888,
+      "empty_sets": 21,
+      "two_label_sets": 0,
+      "fn": 0,
+      "fp": 0,
+      "review": 21,
+      "review_malignant": 4,
+      "review_benign": 17,
+      "cost": 21
+    },
+    {
+      "alpha": 0.2,
+      "q_benign": 0.016752909192907735,
+      "q_malignant": 0.16241796947364828,
+      "coverage": 0.7631578947368421,
+      "malignant_coverage": 0.8809523809523809,
+      "benign_coverage": 0.6944444444444444,
+      "empty_sets": 27,
+      "two_label_sets": 0,
+      "fn": 0,
+      "fp": 0,
+      "review": 27,
+      "review_malignant": 5,
+      "review_benign": 22,
+      "cost": 27
+    }
+  ]
+}

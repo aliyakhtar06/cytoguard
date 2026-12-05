@@ -1,0 +1,1912 @@
+{
+  "checks": {
+    "rows": 569,
+    "features": 30,
+    "missing": 0,
+    "nonfinite": 0,
+    "duplicate_rows": 0,
+    "class_counts": {
+      "malignant": 212,
+      "benign": 357
+    },
+    "split_counts": [
+      341,
+      114,
+      114
+    ],
+    "split_malignant": [
+      127,
+      43,
+      42
+    ],
+    "split_disjoint": true,
+    "scaler_training_mean_matches": true,
+    "data_sha256": "3019c221882c9c756a9b1c76da7ad72cf606ffe8e51791044aeaadeb33efbd12",
+    "split_sha256": [
+      "37270a8f67f05ab30d6078453b736edb370c3e241c244c162d4a9f0777fc7f62",
+      "82b410c778eb46105ffdaf67b6ff4d9e074c500de56cb2f8f0c99a54ff142795",
+      "038b3fb5a2204e282a037b2a716dd20847152e9ebe80d0f7f2fc3840e5b56232"
+    ],
+    "versions": {
+      "python": "3.13.5",
+      "numpy": "2.3.5",
+      "sklearn": "1.8.0",
+      "scipy": "1.17.0"
+    }
+  },
+  "policies": [
+    {
+      "name": "Binary 0.50",
+      "lower": 0.5,
+      "upper": 0.5,
+      "fn": 4,
+      "fp": 0,
+      "review": 0,
+      "review_malignant": 0,
+      "review_benign": 0,
+      "cost": 40,
+      "n": 114,
+      "tp": 38,
+      "tn": 72,
+      "malignant": 42,
+      "benign": 72,
+      "coverage": 1.0,
+      "selective_accuracy": 0.9649122807017544,
+      "miss_rate": 0.09523809523809523,
+      "miss_ci": [
+        0.03766224880557388,
+        0.22065105808571023
+      ],
+      "review_ci": [
+        0.0,
+        0.03259853415884162
+      ],
+      "malignant_review_rate": 0.0,
+      "benign_review_rate": 0.0,
+      "malignant_auto_positive_rate": 0.9047619047619048,
+      "benign_auto_negative_rate": 1.0,
+      "review_per_100": 0.0,
+      "miss_per_100_malignant": 9.523809523809524
+    },
+    {
+      "name": "Binary 0.20",
+      "lower": 0.2,
+      "upper": 0.2,
+      "fn": 1,
+      "fp": 3,
+      "review": 0,
+      "review_malignant": 0,
+      "review_benign": 0,
+      "cost": 16,
+      "n": 114,
+      "tp": 41,
+      "tn": 69,
+      "malignant": 42,
+      "benign": 72,
+      "coverage": 1.0,
+      "selective_accuracy": 0.9649122807017544,
+      "miss_rate": 0.023809523809523808,
+      "miss_ci": [
+        0.004215404134432499,
+        0.12321201573766646
+      ],
+      "review_ci": [
+        0.0,
+        0.03259853415884162
+      ],
+      "malignant_review_rate": 0.0,
+      "benign_review_rate": 0.0,
+      "malignant_auto_positive_rate": 0.9761904761904762,
+      "benign_auto_negative_rate": 0.9583333333333334,
+      "review_per_100": 0.0,
+      "miss_per_100_malignant": 2.380952380952381
+    },
+    {
+      "name": "Deferral 0.20\u20130.50",
+      "lower": 0.2,
+      "upper": 0.5,
+      "fn": 1,
+      "fp": 0,
+      "review": 6,
+      "review_malignant": 3,
+      "review_benign": 3,
+      "cost": 16,
+      "n": 114,
+      "tp": 38,
+      "tn": 69,
+      "malignant": 42,
+      "benign": 72,
+      "coverage": 0.9473684210526315,
+      "selective_accuracy": 0.9907407407407407,
+      "miss_rate": 0.023809523809523808,
+      "miss_ci": [
+        0.004215404134432499,
+        0.12321201573766646
+      ],
+      "review_ci": [
+        0.024342161507909528,
+        0.11008810589736981
+      ],
+      "malignant_review_rate": 0.07142857142857142,
+      "benign_review_rate": 0.041666666666666664,
+      "malignant_auto_positive_rate": 0.9047619047619048,
+      "benign_auto_negative_rate": 0.9583333333333334,
+      "review_per_100": 5.2631578947368425,
+      "miss_per_100_malignant": 2.380952380952381
+    },
+    {
+      "name": "Validation-selected binary",
+      "lower": 0.2,
+      "upper": 0.2,
+      "fn": 1,
+      "fp": 3,
+      "review": 0,
+      "review_malignant": 0,
+      "review_benign": 0,
+      "cost": 16,
+      "n": 114,
+      "tp": 41,
+      "tn": 69,
+      "malignant": 42,
+      "benign": 72,
+      "coverage": 1.0,
+      "selective_accuracy": 0.9649122807017544,
+      "miss_rate": 0.023809523809523808,
+      "miss_ci": [
+        0.004215404134432499,
+        0.12321201573766646
+      ],
+      "review_ci": [
+        0.0,
+        0.03259853415884162
+      ],
+      "malignant_review_rate": 0.0,
+      "benign_review_rate": 0.0,
+      "malignant_auto_positive_rate": 0.9761904761904762,
+      "benign_auto_negative_rate": 0.9583333333333334,
+      "review_per_100": 0.0,
+      "miss_per_100_malignant": 2.380952380952381
+    }
+  ],
+  "binary_threshold": 0.2,
+  "bootstrap": {
+    "n": 4000,
+    "seed": 20261202,
+    "columns": [
+      "miss difference vs 0.50",
+      "cost difference vs 0.50",
+      "cost difference vs 0.20",
+      "cost difference vs tuned binary",
+      "ROC AUC"
+    ],
+    "ci": [
+      [
+        -7.0,
+        0.0
+      ],
+      [
+        -58.0,
+        2.0
+      ],
+      [
+        -5.0,
+        5.0
+      ],
+      [
+        -5.0,
+        5.0
+      ],
+      [
+        0.9808201058201058,
+        1.0
+      ]
+    ]
+  },
+  "capacity": [
+    {
+      "cap": 0,
+      "lo": 0.5,
+      "hi": 0.5,
+      "validation_reviews": 0,
+      "fn": 4,
+      "fp": 0,
+      "review": 0,
+      "review_malignant": 0,
+      "review_benign": 0,
+      "cost": 40,
+      "n": 114,
+      "tp": 38,
+      "tn": 72,
+      "malignant": 42,
+      "benign": 72,
+      "coverage": 1.0,
+      "selective_accuracy": 0.9649122807017544,
+      "miss_rate": 0.09523809523809523,
+      "miss_ci": [
+        0.03766224880557388,
+        0.22065105808571023
+      ],
+      "review_ci": [
+        0.0,
+        0.03259853415884162
+      ],
+      "malignant_review_rate": 0.0,
+      "benign_review_rate": 0.0,
+      "malignant_auto_positive_rate": 0.9047619047619048,
+      "benign_auto_negative_rate": 1.0,
+      "review_per_100": 0.0,
+      "miss_per_100_malignant": 9.523809523809524
+    },
+    {
+      "cap": 0.025,
+      "lo": 0.3,
+      "hi": 0.5,
+      "validation_reviews": 2,
+      "fn": 2,
+      "fp": 0,
+      "review": 3,
+      "review_malignant": 2,
+      "review_benign": 1,
+      "cost": 23,
+      "n": 114,
+      "tp": 38,
+      "tn": 71,
+      "malignant": 42,
+      "benign": 72,
+      "coverage": 0.9736842105263158,
+      "selective_accuracy": 0.9819819819819819,
+      "miss_rate": 0.047619047619047616,
+      "miss_ci": [
+        0.013157524908905607,
+        0.15789852396958842
+      ],
+      "review_ci": [
+        0.008989561308648218,
+        0.07452483947341226
+      ],
+      "malignant_review_rate": 0.047619047619047616,
+      "benign_review_rate": 0.013888888888888888,
+      "malignant_auto_positive_rate": 0.9047619047619048,
+      "benign_auto_negative_rate": 0.9861111111111112,
+      "review_per_100": 2.6315789473684212,
+      "miss_per_100_malignant": 4.761904761904762
+    },
+    {
+      "cap": 0.05,
+      "lo": 0.2,
+      "hi": 0.5,
+      "validation_reviews": 4,
+      "fn": 1,
+      "fp": 0,
+      "review": 6,
+      "review_malignant": 3,
+      "review_benign": 3,
+      "cost": 16,
+      "n": 114,
+      "tp": 38,
+      "tn": 69,
+      "malignant": 42,
+      "benign": 72,
+      "coverage": 0.9473684210526315,
+      "selective_accuracy": 0.9907407407407407,
+      "miss_rate": 0.023809523809523808,
+      "miss_ci": [
+        0.004215404134432499,
+        0.12321201573766646
+      ],
+      "review_ci": [
+        0.024342161507909528,
+        0.11008810589736981
+      ],
+      "malignant_review_rate": 0.07142857142857142,
+      "benign_review_rate": 0.041666666666666664,
+      "malignant_auto_positive_rate": 0.9047619047619048,
+      "benign_auto_negative_rate": 0.9583333333333334,
+      "review_per_100": 5.2631578947368425,
+      "miss_per_100_malignant": 2.380952380952381
+    },
+    {
+      "cap": 0.075,
+      "lo": 0.2,
+      "hi": 0.5,
+      "validation_reviews": 4,
+      "fn": 1,
+      "fp": 0,
+      "review": 6,
+      "review_malignant": 3,
+      "review_benign": 3,
+      "cost": 16,
+      "n": 114,
+      "tp": 38,
+      "tn": 69,
+      "malignant": 42,
+      "benign": 72,
+      "coverage": 0.9473684210526315,
+      "selective_accuracy": 0.9907407407407407,
+      "miss_rate": 0.023809523809523808,
+      "miss_ci": [
+        0.004215404134432499,
+        0.12321201573766646
+      ],
+      "review_ci": [
+        0.024342161507909528,
+        0.11008810589736981
+      ],
+      "malignant_review_rate": 0.07142857142857142,
+      "benign_review_rate": 0.041666666666666664,
+      "malignant_auto_positive_rate": 0.9047619047619048,
+      "benign_auto_negative_rate": 0.9583333333333334,
+      "review_per_100": 5.2631578947368425,
+      "miss_per_100_malignant": 2.380952380952381
+    },
+    {
+      "cap": 0.1,
+      "lo": 0.2,
+      "hi": 0.5,
+      "validation_reviews": 4,
+      "fn": 1,
+      "fp": 0,
+      "review": 6,
+      "review_malignant": 3,
+      "review_benign": 3,
+      "cost": 16,
+      "n": 114,
+      "tp": 38,
+      "tn": 69,
+      "malignant": 42,
+      "benign": 72,
+      "coverage": 0.9473684210526315,
+      "selective_accuracy": 0.9907407407407407,
+      "miss_rate": 0.023809523809523808,
+      "miss_ci": [
+        0.004215404134432499,
+        0.12321201573766646
+      ],
+      "review_ci": [
+        0.024342161507909528,
+        0.11008810589736981
+      ],
+      "malignant_review_rate": 0.07142857142857142,
+      "benign_review_rate": 0.041666666666666664,
+      "malignant_auto_positive_rate": 0.9047619047619048,
+      "benign_auto_negative_rate": 0.9583333333333334,
+      "review_per_100": 5.2631578947368425,
+      "miss_per_100_malignant": 2.380952380952381
+    },
+    {
+      "cap": 0.15,
+      "lo": 0.2,
+      "hi": 0.5,
+      "validation_reviews": 4,
+      "fn": 1,
+      "fp": 0,
+      "review": 6,
+      "review_malignant": 3,
+      "review_benign": 3,
+      "cost": 16,
+      "n": 114,
+      "tp": 38,
+      "tn": 69,
+      "malignant": 42,
+      "benign": 72,
+      "coverage": 0.9473684210526315,
+      "selective_accuracy": 0.9907407407407407,
+      "miss_rate": 0.023809523809523808,
+      "miss_ci": [
+        0.004215404134432499,
+        0.12321201573766646
+      ],
+      "review_ci": [
+        0.024342161507909528,
+        0.11008810589736981
+      ],
+      "malignant_review_rate": 0.07142857142857142,
+      "benign_review_rate": 0.041666666666666664,
+      "malignant_auto_positive_rate": 0.9047619047619048,
+      "benign_auto_negative_rate": 0.9583333333333334,
+      "review_per_100": 5.2631578947368425,
+      "miss_per_100_malignant": 2.380952380952381
+    },
+    {
+      "cap": 0.2,
+      "lo": 0.2,
+      "hi": 0.5,
+      "validation_reviews": 4,
+      "fn": 1,
+      "fp": 0,
+      "review": 6,
+      "review_malignant": 3,
+      "review_benign": 3,
+      "cost": 16,
+      "n": 114,
+      "tp": 38,
+      "tn": 69,
+      "malignant": 42,
+      "benign": 72,
+      "coverage": 0.9473684210526315,
+      "selective_accuracy": 0.9907407407407407,
+      "miss_rate": 0.023809523809523808,
+      "miss_ci": [
+        0.004215404134432499,
+        0.12321201573766646
+      ],
+      "review_ci": [
+        0.024342161507909528,
+        0.11008810589736981
+      ],
+      "malignant_review_rate": 0.07142857142857142,
+      "benign_review_rate": 0.041666666666666664,
+      "malignant_auto_positive_rate": 0.9047619047619048,
+      "benign_auto_negative_rate": 0.9583333333333334,
+      "review_per_100": 5.2631578947368425,
+      "miss_per_100_malignant": 2.380952380952381
+    },
+    {
+      "cap": 0.3,
+      "lo": 0.2,
+      "hi": 0.5,
+      "validation_reviews": 4,
+      "fn": 1,
+      "fp": 0,
+      "review": 6,
+      "review_malignant": 3,
+      "review_benign": 3,
+      "cost": 16,
+      "n": 114,
+      "tp": 38,
+      "tn": 69,
+      "malignant": 42,
+      "benign": 72,
+      "coverage": 0.9473684210526315,
+      "selective_accuracy": 0.9907407407407407,
+      "miss_rate": 0.023809523809523808,
+      "miss_ci": [
+        0.004215404134432499,
+        0.12321201573766646
+      ],
+      "review_ci": [
+        0.024342161507909528,
+        0.11008810589736981
+      ],
+      "malignant_review_rate": 0.07142857142857142,
+      "benign_review_rate": 0.041666666666666664,
+      "malignant_auto_positive_rate": 0.9047619047619048,
+      "benign_auto_negative_rate": 0.9583333333333334,
+      "review_per_100": 5.2631578947368425,
+      "miss_per_100_malignant": 2.380952380952381
+    },
+    {
+      "cap": 1.0,
+      "lo": 0.2,
+      "hi": 0.5,
+      "validation_reviews": 4,
+      "fn": 1,
+      "fp": 0,
+      "review": 6,
+      "review_malignant": 3,
+      "review_benign": 3,
+      "cost": 16,
+      "n": 114,
+      "tp": 38,
+      "tn": 69,
+      "malignant": 42,
+      "benign": 72,
+      "coverage": 0.9473684210526315,
+      "selective_accuracy": 0.9907407407407407,
+      "miss_rate": 0.023809523809523808,
+      "miss_ci": [
+        0.004215404134432499,
+        0.12321201573766646
+      ],
+      "review_ci": [
+        0.024342161507909528,
+        0.11008810589736981
+      ],
+      "malignant_review_rate": 0.07142857142857142,
+      "benign_review_rate": 0.041666666666666664,
+      "malignant_auto_positive_rate": 0.9047619047619048,
+      "benign_auto_negative_rate": 0.9583333333333334,
+      "review_per_100": 5.2631578947368425,
+      "miss_per_100_malignant": 2.380952380952381
+    }
+  ],
+  "cost": [
+    {
+      "fn": 2,
+      "fp": 1,
+      "review": 0.5,
+      "costs": [
+        8.0,
+        5.0,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "fn": 2,
+      "fp": 1,
+      "review": 1,
+      "costs": [
+        8,
+        5,
+        8,
+        5
+      ]
+    },
+    {
+      "fn": 2,
+      "fp": 1,
+      "review": 2,
+      "costs": [
+        8,
+        5,
+        14,
+        5
+      ]
+    },
+    {
+      "fn": 2,
+      "fp": 1,
+      "review": 5,
+      "costs": [
+        8,
+        5,
+        32,
+        5
+      ]
+    },
+    {
+      "fn": 2,
+      "fp": 2,
+      "review": 0.5,
+      "costs": [
+        8.0,
+        8.0,
+        5.0,
+        8.0
+      ]
+    },
+    {
+      "fn": 2,
+      "fp": 2,
+      "review": 1,
+      "costs": [
+        8,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "fn": 2,
+      "fp": 2,
+      "review": 2,
+      "costs": [
+        8,
+        8,
+        14,
+        8
+      ]
+    },
+    {
+      "fn": 2,
+      "fp": 2,
+      "review": 5,
+      "costs": [
+        8,
+        8,
+        32,
+        8
+      ]
+    },
+    {
+      "fn": 2,
+      "fp": 5,
+      "review": 0.5,
+      "costs": [
+        8.0,
+        17.0,
+        5.0,
+        17.0
+      ]
+    },
+    {
+      "fn": 2,
+      "fp": 5,
+      "review": 1,
+      "costs": [
+        8,
+        17,
+        8,
+        17
+      ]
+    },
+    {
+      "fn": 2,
+      "fp": 5,
+      "review": 2,
+      "costs": [
+        8,
+        17,
+        14,
+        17
+      ]
+    },
+    {
+      "fn": 2,
+      "fp": 5,
+      "review": 5,
+      "costs": [
+        8,
+        17,
+        32,
+        17
+      ]
+    },
+    {
+      "fn": 5,
+      "fp": 1,
+      "review": 0.5,
+      "costs": [
+        20.0,
+        8.0,
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "fn": 5,
+      "fp": 1,
+      "review": 1,
+      "costs": [
+        20,
+        8,
+        11,
+        8
+      ]
+    },
+    {
+      "fn": 5,
+      "fp": 1,
+      "review": 2,
+      "costs": [
+        20,
+        8,
+        17,
+        8
+      ]
+    },
+    {
+      "fn": 5,
+      "fp": 1,
+      "review": 5,
+      "costs": [
+        20,
+        8,
+        35,
+        8
+      ]
+    },
+    {
+      "fn": 5,
+      "fp": 2,
+      "review": 0.5,
+      "costs": [
+        20.0,
+        11.0,
+        8.0,
+        11.0
+      ]
+    },
+    {
+      "fn": 5,
+      "fp": 2,
+      "review": 1,
+      "costs": [
+        20,
+        11,
+        11,
+        11
+      ]
+    },
+    {
+      "fn": 5,
+      "fp": 2,
+      "review": 2,
+      "costs": [
+        20,
+        11,
+        17,
+        11
+      ]
+    },
+    {
+      "fn": 5,
+      "fp": 2,
+      "review": 5,
+      "costs": [
+        20,
+        11,
+        35,
+        11
+      ]
+    },
+    {
+      "fn": 5,
+      "fp": 5,
+      "review": 0.5,
+      "costs": [
+        20.0,
+        20.0,
+        8.0,
+        20.0
+      ]
+    },
+    {
+      "fn": 5,
+      "fp": 5,
+      "review": 1,
+      "costs": [
+        20,
+        20,
+        11,
+        20
+      ]
+    },
+    {
+      "fn": 5,
+      "fp": 5,
+      "review": 2,
+      "costs": [
+        20,
+        20,
+        17,
+        20
+      ]
+    },
+    {
+      "fn": 5,
+      "fp": 5,
+      "review": 5,
+      "costs": [
+        20,
+        20,
+        35,
+        20
+      ]
+    },
+    {
+      "fn": 10,
+      "fp": 1,
+      "review": 0.5,
+      "costs": [
+        40.0,
+        13.0,
+        13.0,
+        13.0
+      ]
+    },
+    {
+      "fn": 10,
+      "fp": 1,
+      "review": 1,
+      "costs": [
+        40,
+        13,
+        16,
+        13
+      ]
+    },
+    {
+      "fn": 10,
+      "fp": 1,
+      "review": 2,
+      "costs": [
+        40,
+        13,
+        22,
+        13
+      ]
+    },
+    {
+      "fn": 10,
+      "fp": 1,
+      "review": 5,
+      "costs": [
+        40,
+        13,
+        40,
+        13
+      ]
+    },
+    {
+      "fn": 10,
+      "fp": 2,
+      "review": 0.5,
+      "costs": [
+        40.0,
+        16.0,
+        13.0,
+        16.0
+      ]
+    },
+    {
+      "fn": 10,
+      "fp": 2,
+      "review": 1,
+      "costs": [
+        40,
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "fn": 10,
+      "fp": 2,
+      "review": 2,
+      "costs": [
+        40,
+        16,
+        22,
+        16
+      ]
+    },
+    {
+      "fn": 10,
+      "fp": 2,
+      "review": 5,
+      "costs": [
+        40,
+        16,
+        40,
+        16
+      ]
+    },
+    {
+      "fn": 10,
+      "fp": 5,
+      "review": 0.5,
+      "costs": [
+        40.0,
+        25.0,
+        13.0,
+        25.0
+      ]
+    },
+    {
+      "fn": 10,
+      "fp": 5,
+      "review": 1,
+      "costs": [
+        40,
+        25,
+        16,
+        25
+      ]
+    },
+    {
+      "fn": 10,
+      "fp": 5,
+      "review": 2,
+      "costs": [
+        40,
+        25,
+        22,
+        25
+      ]
+    },
+    {
+      "fn": 10,
+      "fp": 5,
+      "review": 5,
+      "costs": [
+        40,
+        25,
+        40,
+        25
+      ]
+    },
+    {
+      "fn": 20,
+      "fp": 1,
+      "review": 0.5,
+      "costs": [
+        80.0,
+        23.0,
+        23.0,
+        23.0
+      ]
+    },
+    {
+      "fn": 20,
+      "fp": 1,
+      "review": 1,
+      "costs": [
+        80,
+        23,
+        26,
+        23
+      ]
+    },
+    {
+      "fn": 20,
+      "fp": 1,
+      "review": 2,
+      "costs": [
+        80,
+        23,
+        32,
+        23
+      ]
+    },
+    {
+      "fn": 20,
+      "fp": 1,
+      "review": 5,
+      "costs": [
+        80,
+        23,
+        50,
+        23
+      ]
+    },
+    {
+      "fn": 20,
+      "fp": 2,
+      "review": 0.5,
+      "costs": [
+        80.0,
+        26.0,
+        23.0,
+        26.0
+      ]
+    },
+    {
+      "fn": 20,
+      "fp": 2,
+      "review": 1,
+      "costs": [
+        80,
+        26,
+        26,
+        26
+      ]
+    },
+    {
+      "fn": 20,
+      "fp": 2,
+      "review": 2,
+      "costs": [
+        80,
+        26,
+        32,
+        26
+      ]
+    },
+    {
+      "fn": 20,
+      "fp": 2,
+      "review": 5,
+      "costs": [
+        80,
+        26,
+        50,
+        26
+      ]
+    },
+    {
+      "fn": 20,
+      "fp": 5,
+      "review": 0.5,
+      "costs": [
+        80.0,
+        35.0,
+        23.0,
+        35.0
+      ]
+    },
+    {
+      "fn": 20,
+      "fp": 5,
+      "review": 1,
+      "costs": [
+        80,
+        35,
+        26,
+        35
+      ]
+    },
+    {
+      "fn": 20,
+      "fp": 5,
+      "review": 2,
+      "costs": [
+        80,
+        35,
+        32,
+        35
+      ]
+    },
+    {
+      "fn": 20,
+      "fp": 5,
+      "review": 5,
+      "costs": [
+        80,
+        35,
+        50,
+        35
+      ]
+    },
+    {
+      "fn": 50,
+      "fp": 1,
+      "review": 0.5,
+      "costs": [
+        200.0,
+        53.0,
+        53.0,
+        53.0
+      ]
+    },
+    {
+      "fn": 50,
+      "fp": 1,
+      "review": 1,
+      "costs": [
+        200,
+        53,
+        56,
+        53
+      ]
+    },
+    {
+      "fn": 50,
+      "fp": 1,
+      "review": 2,
+      "costs": [
+        200,
+        53,
+        62,
+        53
+      ]
+    },
+    {
+      "fn": 50,
+      "fp": 1,
+      "review": 5,
+      "costs": [
+        200,
+        53,
+        80,
+        53
+      ]
+    },
+    {
+      "fn": 50,
+      "fp": 2,
+      "review": 0.5,
+      "costs": [
+        200.0,
+        56.0,
+        53.0,
+        56.0
+      ]
+    },
+    {
+      "fn": 50,
+      "fp": 2,
+      "review": 1,
+      "costs": [
+        200,
+        56,
+        56,
+        56
+      ]
+    },
+    {
+      "fn": 50,
+      "fp": 2,
+      "review": 2,
+      "costs": [
+        200,
+        56,
+        62,
+        56
+      ]
+    },
+    {
+      "fn": 50,
+      "fp": 2,
+      "review": 5,
+      "costs": [
+        200,
+        56,
+        80,
+        56
+      ]
+    },
+    {
+      "fn": 50,
+      "fp": 5,
+      "review": 0.5,
+      "costs": [
+        200.0,
+        65.0,
+        53.0,
+        65.0
+      ]
+    },
+    {
+      "fn": 50,
+      "fp": 5,
+      "review": 1,
+      "costs": [
+        200,
+        65,
+        56,
+        65
+      ]
+    },
+    {
+      "fn": 50,
+      "fp": 5,
+      "review": 2,
+      "costs": [
+        200,
+        65,
+        62,
+        65
+      ]
+    },
+    {
+      "fn": 50,
+      "fp": 5,
+      "review": 5,
+      "costs": [
+        200,
+        65,
+        80,
+        65
+      ]
+    }
+  ],
+  "calibration": {
+    "bins": [
+      {
+        "lo": 0.0,
+        "hi": 0.1,
+        "n": 66,
+        "malignant": 1,
+        "mean": 0.0152309135729587,
+        "fraction": 0.015151515151515152,
+        "ci": [
+          0.0026796405439821064,
+          0.08095920262066399
+        ]
+      },
+      {
+        "lo": 0.1,
+        "hi": 0.2,
+        "n": 4,
+        "malignant": 0,
+        "mean": 0.13947735840866096,
+        "fraction": 0.0,
+        "ci": [
+          0.0,
+          0.4898908364545973
+        ]
+      },
+      {
+        "lo": 0.2,
+        "hi": 0.3,
+        "n": 3,
+        "malignant": 1,
+        "mean": 0.2241096103168362,
+        "fraction": 0.3333333333333333,
+        "ci": [
+          0.06149194472039621,
+          0.7923403991979522
+        ]
+      },
+      {
+        "lo": 0.3,
+        "hi": 0.4,
+        "n": 0,
+        "malignant": 0,
+        "mean": null,
+        "fraction": null,
+        "ci": [
+          null,
+          null
+        ]
+      },
+      {
+        "lo": 0.4,
+        "hi": 0.5,
+        "n": 3,
+        "malignant": 2,
+        "mean": 0.4399037359022364,
+        "fraction": 0.6666666666666666,
+        "ci": [
+          0.2076596008020477,
+          0.9385080552796037
+        ]
+      },
+      {
+        "lo": 0.5,
+        "hi": 0.6,
+        "n": 0,
+        "malignant": 0,
+        "mean": null,
+        "fraction": null,
+        "ci": [
+          null,
+          null
+        ]
+      },
+      {
+        "lo": 0.6,
+        "hi": 0.7,
+        "n": 1,
+        "malignant": 1,
+        "mean": 0.6978460031808112,
+        "fraction": 1.0,
+        "ci": [
+          0.20654931437723745,
+          1.0
+        ]
+      },
+      {
+        "lo": 0.7,
+        "hi": 0.8,
+        "n": 0,
+        "malignant": 0,
+        "mean": null,
+        "fraction": null,
+        "ci": [
+          null,
+          null
+        ]
+      },
+      {
+        "lo": 0.8,
+        "hi": 0.9,
+        "n": 1,
+        "malignant": 1,
+        "mean": 0.8842926627631584,
+        "fraction": 1.0,
+        "ci": [
+          0.20654931437723745,
+          1.0
+        ]
+      },
+      {
+        "lo": 0.9,
+        "hi": 1.0,
+        "n": 36,
+        "malignant": 36,
+        "mean": 0.9855387299061231,
+        "fraction": 1.0,
+        "ci": [
+          0.9035813714055363,
+          1.0
+        ]
+      }
+    ],
+    "ece": 0.022013831124809632,
+    "brier": 0.02392097099409241,
+    "prevalence_brier": 0.23270308449721835,
+    "log_loss": 0.0861405639380711,
+    "average_precision": 0.9919914842274095,
+    "prevalence": 0.3684210526315789
+  },
+  "noise": [
+    {
+      "sd": 0.05,
+      "mean": [
+        0.013859649122807032,
+        1.03,
+        0.29,
+        5.24
+      ],
+      "p95": [
+        0.02631578947368421,
+        1.0,
+        1.0,
+        7.0
+      ]
+    },
+    {
+      "sd": 0.1,
+      "mean": [
+        0.022192982456140365,
+        1.19,
+        0.36,
+        4.81
+      ],
+      "p95": [
+        0.035526315789473656,
+        2.0,
+        1.0,
+        7.0
+      ]
+    },
+    {
+      "sd": 0.25,
+      "mean": [
+        0.04570175438596493,
+        1.38,
+        0.63,
+        5.36
+      ],
+      "p95": [
+        0.07017543859649122,
+        2.0,
+        2.0,
+        8.0
+      ]
+    },
+    {
+      "sd": 0.5,
+      "mean": [
+        0.08815789473684207,
+        1.84,
+        2.19,
+        6.44
+      ],
+      "p95": [
+        0.12280701754385964,
+        3.0,
+        4.0,
+        10.0
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "name": "Mean features",
+      "n": 10,
+      "auc": 0.9804894179894179,
+      "brier": 0.05491267708211871,
+      "fn": 5,
+      "fp": 4,
+      "review": 0,
+      "review_malignant": 0,
+      "review_benign": 0,
+      "cost": 58
+    },
+    {
+      "name": "Standard error features",
+      "n": 10,
+      "auc": 0.9560185185185186,
+      "brier": 0.09452227380306427,
+      "fn": 12,
+      "fp": 4,
+      "review": 0,
+      "review_malignant": 0,
+      "review_benign": 0,
+      "cost": 128
+    },
+    {
+      "name": "Worst features",
+      "n": 10,
+      "auc": 0.9966931216931217,
+      "brier": 0.016804253078045974,
+      "fn": 1,
+      "fp": 0,
+      "review": 0,
+      "review_malignant": 0,
+      "review_benign": 0,
+      "cost": 10
+    },
+    {
+      "name": "All features",
+      "n": 30,
+      "auc": 0.9940476190476191,
+      "brier": 0.02392097099409233,
+      "fn": 4,
+      "fp": 0,
+      "review": 0,
+      "review_malignant": 0,
+      "review_benign": 0,
+      "cost": 40
+    }
+  ],
+  "review_scenarios": [
+    {
+      "review_sensitivity": 0,
+      "review_specificity": 0.5,
+      "expected_misses": 4,
+      "expected_false_positives": 1.5
+    },
+    {
+      "review_sensitivity": 0,
+      "review_specificity": 0.9,
+      "expected_misses": 4,
+      "expected_false_positives": 0.29999999999999993
+    },
+    {
+      "review_sensitivity": 0,
+      "review_specificity": 1,
+      "expected_misses": 4,
+      "expected_false_positives": 0
+    },
+    {
+      "review_sensitivity": 0.5,
+      "review_specificity": 0.5,
+      "expected_misses": 2.5,
+      "expected_false_positives": 1.5
+    },
+    {
+      "review_sensitivity": 0.5,
+      "review_specificity": 0.9,
+      "expected_misses": 2.5,
+      "expected_false_positives": 0.29999999999999993
+    },
+    {
+      "review_sensitivity": 0.5,
+      "review_specificity": 1,
+      "expected_misses": 2.5,
+      "expected_false_positives": 0
+    },
+    {
+      "review_sensitivity": 0.75,
+      "review_specificity": 0.5,
+      "expected_misses": 1.75,
+      "expected_false_positives": 1.5
+    },
+    {
+      "review_sensitivity": 0.75,
+      "review_specificity": 0.9,
+      "expected_misses": 1.75,
+      "expected_false_positives": 0.29999999999999993
+    },
+    {
+      "review_sensitivity": 0.75,
+      "review_specificity": 1,
+      "expected_misses": 1.75,
+      "expected_false_positives": 0
+    },
+    {
+      "review_sensitivity": 0.9,
+      "review_specificity": 0.5,
+      "expected_misses": 1.2999999999999998,
+      "expected_false_positives": 1.5
+    },
+    {
+      "review_sensitivity": 0.9,
+      "review_specificity": 0.9,
+      "expected_misses": 1.2999999999999998,
+      "expected_false_positives": 0.29999999999999993
+    },
+    {
+      "review_sensitivity": 0.9,
+      "review_specificity": 1,
+      "expected_misses": 1.2999999999999998,
+      "expected_false_positives": 0
+    },
+    {
+      "review_sensitivity": 1,
+      "review_specificity": 0.5,
+      "expected_misses": 1,
+      "expected_false_positives": 1.5
+    },
+    {
+      "review_sensitivity": 1,
+      "review_specificity": 0.9,
+      "expected_misses": 1,
+      "expected_false_positives": 0.29999999999999993
+    },
+    {
+      "review_sensitivity": 1,
+      "review_specificity": 1,
+      "expected_misses": 1,
+      "expected_false_positives": 0
+    }
+  ],
+  "train_min": [
+    7.691,
+    9.71,
+    47.98,
+    170.4,
+    0.06251,
+    0.01938,
+    0.0,
+    0.0,
+    0.106,
+    0.05024,
+    0.1115,
+    0.3602,
+    0.757,
+    6.802,
+    0.001713,
+    0.002252,
+    0.0,
+    0.0,
+    0.007882,
+    0.0008948,
+    8.678,
+    12.02,
+    54.49,
+    223.6,
+    0.07117,
+    0.02729,
+    0.0,
+    0.0,
+    0.1565,
+    0.05504
+  ],
+  "train_max": [
+    28.11,
+    39.28,
+    188.5,
+    2499.0,
+    0.1634,
+    0.3454,
+    0.4268,
+    0.2012,
+    0.2906,
+    0.09744,
+    2.873,
+    4.885,
+    21.98,
+    525.6,
+    0.03113,
+    0.1064,
+    0.396,
+    0.05279,
+    0.07895,
+    0.02984,
+    32.49,
+    49.54,
+    214.0,
+    3432.0,
+    0.2226,
+    1.058,
+    1.252,
+    0.291,
+    0.6638,
+    0.2075
+  ],
+  "outside_training_range_cases": 4,
+  "outside_counts": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "seed_results": [
+    [
+      0,
+      0.05,
+      0.6,
+      3,
+      0,
+      18,
+      32,
+      30,
+      18
+    ],
+    [
+      1,
+      0.3,
+      0.5,
+      3,
+      3,
+      2,
+      30,
+      34,
+      32
+    ],
+    [
+      2,
+      0.2,
+      0.5,
+      1,
+      1,
+      4,
+      10,
+      18,
+      14
+    ],
+    [
+      3,
+      0.2,
+      0.5,
+      1,
+      1,
+      2,
+      12,
+      16,
+      14
+    ],
+    [
+      4,
+      0.2,
+      0.5,
+      7,
+      3,
+      9,
+      70,
+      40,
+      39
+    ],
+    [
+      5,
+      0.3,
+      0.5,
+      1,
+      1,
+      1,
+      14,
+      16,
+      15
+    ],
+    [
+      6,
+      0.3,
+      0.7,
+      1,
+      1,
+      4,
+      10,
+      12,
+      14
+    ],
+    [
+      7,
+      0.4,
+      0.5,
+      4,
+      2,
+      3,
+      44,
+      26,
+      27
+    ],
+    [
+      8,
+      0.05,
+      0.6,
+      3,
+      0,
+      19,
+      30,
+      30,
+      19
+    ],
+    [
+      9,
+      0.05,
+      0.5,
+      2,
+      1,
+      8,
+      20,
+      24,
+      18
+    ],
+    [
+      10,
+      0.1,
+      0.5,
+      1,
+      0,
+      8,
+      10,
+      14,
+      8
+    ],
+    [
+      11,
+      0.2,
+      0.5,
+      2,
+      0,
+      3,
+      22,
+      4,
+      5
+    ],
+    [
+      12,
+      0.1,
+      0.6,
+      0,
+      0,
+      9,
+      0,
+      14,
+      9
+    ],
+    [
+      13,
+      0.05,
+      0.5,
+      1,
+      0,
+      10,
+      12,
+      20,
+      12
+    ],
+    [
+      14,
+      0.4,
+      0.5,
+      0,
+      0,
+      1,
+      2,
+      4,
+      3
+    ],
+    [
+      15,
+      0.05,
+      0.5,
+      4,
+      0,
+      13,
+      40,
+      18,
+      13
+    ],
+    [
+      16,
+      0.05,
+      0.5,
+      0,
+      0,
+      11,
+      4,
+      26,
+      15
+    ],
+    [
+      17,
+      0.5,
+      0.5,
+      2,
+      2,
+      0,
+      24,
+      24,
+      24
+    ],
+    [
+      18,
+      0.5,
+      0.5,
+      2,
+      2,
+      0,
+      22,
+      22,
+      22
+    ],
+    [
+      19,
+      0.3,
+      0.5,
+      2,
+      2,
+      2,
+      22,
+      26,
+      24
+    ]
+  ]
+}

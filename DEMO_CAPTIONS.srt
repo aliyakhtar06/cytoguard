@@ -1,0 +1,40 @@
+1
+00:00:00,000 --> 00:00:09,174
+A breast cytology classifier can miss a malignant record while giving a low score. Cytoguard asks when it should defer rather than force a label.
+
+2
+00:00:09,174 --> 00:00:20,129
+On 114 held-out records, the conventional threshold misses four malignant labels. Lowering the threshold misses one but produces three false positives.
+
+3
+00:00:20,129 --> 00:00:29,883
+Deferral also misses one, avoids those three false positives and sends six cases for simulated review. Each square is a real test record.
+
+4
+00:00:29,883 --> 00:00:39,438
+Case seventeen has a score of zero point four two three five. The browser calculates it from thirty features. The reference label is malignant.
+
+5
+00:00:39,438 --> 00:00:48,612
+The contributions describe the model, not biological causes. Acknowledging review does not diagnose the case or change the benchmark.
+
+6
+00:00:48,612 --> 00:00:55,648
+Case sixty-six is the remaining missed malignant record. A low score must not be treated as reassurance.
+
+7
+00:00:55,648 --> 00:01:05,764
+Both alternatives cost sixteen assumed units. Increase the review cost and the lower binary threshold becomes preferable. These are not clinical costs.
+
+8
+00:01:05,764 --> 00:01:14,081
+A five percent validation review cap still produces six reviews on test data. Human review can also make mistakes.
+
+9
+00:01:14,081 --> 00:01:22,854
+Across twenty overlapping splits, missed labels fell in nine, but cost increased in nine. We have not proved clinical benefit.
+
+10
+00:01:22,854 --> 00:01:32,455
+Cytoguard uses archived data only. Source code, model weights, tests and case-level results are included for independent reproduction.
+
